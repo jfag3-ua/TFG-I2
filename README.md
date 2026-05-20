@@ -2,7 +2,7 @@
 
 Este repositorio contiene el código desarrollado para el análisis exploratorio de datos realizado en el Trabajo de Fin de Grado titulado:
 
-**“Análisis de la oferta y demanda de titulaciones de grado mediante técnicas de ciencia de datos”**
+**“Analítica de datos y modelos de lenguaje para el estudio de la oferta y demanda de los grados en la Universidad de Alicante”**
 
 El objetivo del análisis es estudiar la evolución y distribución de la oferta de plazas y de la matrícula de nuevo ingreso en las titulaciones de grado de la Universidad de Alicante, así como analizar el grado de ajuste entre ambas dimensiones mediante indicadores como la tasa de ocupación.
 
